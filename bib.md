@@ -136,7 +136,9 @@ D.O. Krimer, B. Hartl, and S. Rotter,<br>
   
 ## Conferences and Events
 
-* Invited keynote at the Foresight Institute (virtual; scheduled for November 2026)
+* Invited talk at the *Leopoldina Symposium 2027 -- Beyond the Individual: Perception in the Metaorganism*, Kiel, Germany (scheduled for April 2027)
+* Invited keynote at the TACO PhD Meeting 2027 (scheduled for March/April 2027)
+* Invited keynote at the Foresight Institute (<a target="_blank" href="https://www.youtube.com/watch?v=BXkYMlghoe4">virtual</a>; November 2026)
 * Co-organizer of the special session on [*Artificial Life for Science and Engineering*](https://alifeforscience.github.io/); one poster and two talks by supervised students at *ALIFE 2026*, Waterloo, Canada (August 2026)
 * Invited talk at the *ERA Journal Club* (virtual; June 2026)
 * Invited talk at the *Flowers Seminar* at Inria (virtual; May 2026)

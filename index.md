@@ -2,6 +2,8 @@
 
 <img style="float: right; width: 42%; padding: 10px;" src="img/portrait.png">
 
+<i align="left">There is something wonderfully absurd about a universe in which a small fraction of its matter becomes sufficiently fascinated by the rest of it to dedicate a lifetime to understanding it.</i>
+
 <p align="left"> Hi, I'm Ben. I build machine-learning models inspired by biology and physics to understand how intelligence and artificial life emerge in physical systems.</p>
 
 <p align="left"> My goal is to understand and reframe learning, cognition, and biological & artificial intelligence as a collective, scale-free phenomenon — revealing new perspectives on fundamental biological processes such as evolution, computation, intelligence, and life at the edge of order and chaos.</p>

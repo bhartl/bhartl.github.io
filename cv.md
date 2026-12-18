@@ -1,10 +1,17 @@
 ## Current Occupation
-### Independent Postdoctoral Researcher in Bio- and Physics-Inspired Artificial Intelligence
-December 2020 to present
 
-#### Affiliations:
-- _Institute for Theoretical Physics and Center for Material Science at the TU Wien, Vienna, Austria, since 2016_
-- _Allen Discovery Center at Tufts University, Boston, USA, since 2023_
+### Postdoctoral Researcher in Artificial Life and Bio- and Physics-Inspired AI
+
+#### Academic Positions
+
+- **2023–present:** Affiliate Research Scientist (Postdoctoral Researcher), Allen Discovery Center at Tufts University, Medford, MA, USA.
+- **2023–2024:** APART-MINT Postdoctoral Fellow and Principal Investigator, Institute of Theoretical Physics, TU Wien, Austria.
+- **2020–2022**: Research Scientist in Industrial AI — Autonomous Navigation, Reinforcement Learning, Neuroevolution, and World Models.
+
+#### Institutional Affiliations
+
+- *Allen Discovery Center at Tufts University, Medford, MA, USA* — since 2023.
+- *Institute of Theoretical Physics and Center for Material Science, TU Wien, Vienna, Austria* — since 2016.
   
 #### Research Topics:
 - [Unifying Principles in Evolutionary Developmental Biology and Diverse Intelligences](https://www.cell.com/trends/genetics/fulltext/S0168-9525(25)00077-0) (see also [here](https://arxiv.org/abs/2601.14096))
@@ -88,6 +95,12 @@ July 2007, and June 2008 to July 2008
 Implementation of web interface for inventory database and network monitoring system (PHP, LDAP, ORACLE)
 
 ## Teaching Experience
+
+### Guest-lecturer
+- University of Applied Sciences St. Pölten, Austria
+
+### Research and Doctoral Mentoring
+Research mentoring with doctoral researchers at TU Wien, particularly on generative AI, inverse design, and materials discovery (HADES), and early-career researchers at international institutions, including Tufts University, CeMM, and Inria, on Artificial Life, morphogenesis, and collective intelligence.
 
 ### Co-Supervision of Master's Theses - TU Wien, Austria:
 - [A neural network approach to micro-swimmer locomotion](https://repositum.tuwien.at/handle/20.500.12708/16476), M. Hübl (2021), Graded "Sehr Gut"

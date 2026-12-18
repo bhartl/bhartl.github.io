@@ -10,6 +10,6 @@ My research is rooted in **Artificial Life and Diverse Intelligence** — explor
 
 In the [Levin Lab](https://drmichaellevin.org/) at the [Allen Discovery Center at Tufts University](https://allencenter.tufts.edu/), I develop computational models to explore these parallels. I'm particularly intrigued by physical systems whose constituents can adapt the very rules by which they interact, collectively acquiring competencies at larger scales.
 
-My work connects the [generative nature of evolution](https://openreview.net/forum?id=xVefsBbG2O), [multiscale collective intelligence](https://doi.org/10.3390/e26070532), and [developmental plasticity](https://arxiv.org/abs/2609.29755).
+My work connects the [generative nature of evolution](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202511537), [multiscale collective intelligence](https://www.cell.com/trends/genetics/fulltext/S0168-9525(25)00077-0), and [developmental plasticity](https://arxiv.org/abs/2609.29755).
 
 Ultimately, I'd like to understand the physical and computational principles that make living matter so remarkably adaptive — and explore whether the same principles that make biological systems evolvable also make them designable.

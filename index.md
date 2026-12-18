@@ -8,7 +8,7 @@ Hi, I'm Ben. I'm a physicist and AI researcher fascinated by how matter organize
 
 My research is rooted in **Artificial Life and Diverse Intelligence** — exploring life and intelligence not only as we know them, but as they could be. I believe that recent advances in generative AI offer fundamentally new ways to think about biological organization, evolution, and cognition, and that biology, in turn, has much to teach us about AI.
 
-In the [Levin Lab](https://drmichaellevin.org/) at the Allen Discovery Center at Tufts University, I develop computational models to explore these parallels. I'm particularly intrigued by physical systems whose constituents can adapt the very rules by which they interact, collectively acquiring competencies at larger scales.
+In the [Levin Lab](https://drmichaellevin.org/) at the [Allen Discovery Center at Tufts University](https://allencenter.tufts.edu/), I develop computational models to explore these parallels. I'm particularly intrigued by physical systems whose constituents can adapt the very rules by which they interact, collectively acquiring competencies at larger scales.
 
 My work connects the [generative nature of evolution](https://openreview.net/forum?id=xVefsBbG2O), [multiscale collective intelligence](https://doi.org/10.3390/e26070532), and [developmental plasticity](https://arxiv.org/abs/2609.29755).
 
